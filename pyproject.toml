@@ -13,7 +13,7 @@ name = "mkdoo"
 dynamic = ["version"]
 description = "Set up Odoo environments and scaffold new addons from the command line"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "aaronlyy" }]
@@ -25,6 +25,7 @@ classifiers = [
 ]
 dependencies = [
     "jinja2>=3.1",
+    "typer>=0.29.3",
 ]
 
 [project.urls]
